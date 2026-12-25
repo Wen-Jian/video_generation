@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Generated projects & user data
+ai_short_drama/projects/
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Temporary / test outputs & legacy scripts
+*.mp4
+testmmxh3.py
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
